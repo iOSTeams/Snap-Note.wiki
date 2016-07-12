@@ -20,13 +20,19 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Allow users to Share/receive information quickly. 
 
 #### Audience
-[who is this app targeting?]
+All students.
+
 
 #### Experience
-[how will your users interact with this app?]
+-quickly record video/take a picture/record audio of any information
+-record themselves reminding them to fulfill a certain task
+-create folders to organize notes/pictures/recordings
+-speech to text recording**
+-send notes/recordings to other users
+
 
 [Back to top ^](#)
 
@@ -35,10 +41,16 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Camera Screen
+* List of Notes
+* Display Notes 
+* Settings screen
+* Friends sharing screen
 
 #### External services
-* [list which APIs or external services will your app use?]
+* RealmSwift
+* Parse/Firebase
+* Speech to text
 
 #### Views, View Controllers, and other Classes
 * Views

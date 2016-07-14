@@ -102,6 +102,7 @@ _starting the polish_
 * [goals for the week]
 * Fix any bugs
 * User testing
+* Add sprites if necessary and make buttons look nice
 
 #### Week 6
 _submitting to the App Store_

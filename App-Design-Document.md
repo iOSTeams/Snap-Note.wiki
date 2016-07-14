@@ -20,10 +20,10 @@
 ### App Design
 
 #### Objective
-Allow users to Share/receive information quickly. 
+Allow users to Share/capture information quickly. 
 
 #### Audience
-All students.
+All students(HS-College), teens who are forgetful.
 
 
 #### Experience
@@ -50,18 +50,22 @@ All students.
 #### External services
 * RealmSwift
 * Parse/Firebase
-* Speech to text
+* Speech to text API
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * List Notes Table View Cell
 * View Controllers
-  * [list all view controllers you will need]
+  * scrollViewController
+  * listTwoTableViewController
+  * cameraViewController
+  * DisplayNoteViewController
+
 * Other Classes
-  * [list any other classes you will need]
+  * RealmHelper
 
 #### Data models
-* [list all Parse data models your app will need]
+* Note
 
 [Back to top ^](#)
 

@@ -81,6 +81,7 @@ _planing your app_
 
 #### Week 2
 _finishing a usable build_
+* MVP
 * Implement adding a note
 * Persistent data w/ Realm
 * Implement saving a picture as a note

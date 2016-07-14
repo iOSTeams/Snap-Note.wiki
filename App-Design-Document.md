@@ -76,24 +76,36 @@ All students(HS-College), teens who are forgetful.
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Plan all views, view controllers, and how user should interact with the app.
+* Plan Layout
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Implement adding a note
+* Persistent data w/ Realm
+* Implement saving a picture as a note
+* Implement recording w/ voice recorder
+* Implement recording video
 
 #### Week 3
-* [goals for the week]
+* Sending a note to another user **
+* Parse/Firebase
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
+* Finish whatever that I didn't finish
+* Ensure basics: types of ways to capture information are finished, persistence
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
+* Fix any bugs
+* User testing
 
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Icons pics
+* Screen shots
 
 [Back to top ^](#)
